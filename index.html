@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ProJ.X — Career Platform & Hiring Network</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="pj.css">
+</head>
+<body>
+ 
+  <!-- ===== STICKY TOPBAR / NAV ===== -->
+  <header class="topbar" id="topbar">
+    <div class="topbar-inner">
+      <a href="#hero" class="logo">ProJ<span class="logo-dot">.</span>X<span class="reg">®</span></a>
+ 
+      <nav class="mainnav" id="mainnav">
+        <a href="#hero"      data-nav="hero">Mission</a>
+        <a href="#numbers"   data-nav="numbers">Numbers</a>
+        <a href="#process"   data-nav="process">Process</a>
+        <a href="#portfolio" data-nav="portfolio">Portfolio</a>
+        <a href="#apply"     data-nav="apply">Apply</a>
+      </nav>
+ 
+      <div class="topbar-right">
+        <div class="pitch-wrap">
+          <button class="pitch-btn" id="getStartedBtn">Get started <span class="caret">▾</span></button>
+          <div class="pitch-menu" id="getStartedMenu">
+            <button data-open="individual">I'm an individual <small>Free profile</small></button>
+            <button data-open="company">I'm a company <small>$5 / year</small></button>
+          </div>
+        </div>
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="nav-progress" id="navProgress"></div>
+  </header>
+ 
+  <!-- mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#hero">Mission</a>
+    <a href="#numbers">Numbers</a>
+    <a href="#process">Process</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#apply">Apply</a>
+    <button data-open="individual" class="mm-cta">Create free profile</button>
+    <button data-open="company" class="mm-cta ghost">Register company — $5/yr</button>
+  </div>
+ 
+  <!-- ===== HERO ===== -->
+  <section class="section hero" id="hero">
+    <div class="scan-line" aria-hidden="true"></div>
+    <div class="corner-tag tl" aria-hidden="true">SYS:ONLINE</div>
+    <div class="corner-tag tr" aria-hidden="true">2026.v1</div>
+ 
+    <div class="hero-topline">
+      We partner with fresh talent from day one —<br>from empty profile to first paid gig.
+    </div>
+ 
+    <h1 class="hero-headline">
+      Building<br>bold careers<br>that scale
+    </h1>
+ 
+    <div class="hero-card">
+      <div class="hero-card-top">ProJ.X<span class="reg">®</span></div>
+      <p>We give freshers and graduates a free home for their work — and connect companies to talent, no recruiters needed.</p>
+      <p class="strong">From empty profile to first paid gig in under 7 days.</p>
+      <a href="#process" class="card-link">Details <span class="arrow">→</span></a>
+    </div>
+ 
+    <div class="hero-watermark" aria-hidden="true">projx</div>
+ 
+    <div class="hero-meta">
+      <span class="hero-index">01</span>
+      <span class="mono-tag">// CAREER_PLATFORM</span>
+      <span class="hero-year">2026</span>
+    </div>
+ 
+    <div class="hero-bottom-right">
+      <button class="circle-cta" data-open="individual">
+        <span class="circle-icon">→</span> Create your profile
+      </button>
+      <div class="hero-sub">Career Platform &amp; Hiring Network</div>
+    </div>
+  </section>
+ 
+  <!-- ===== NUMBERS ===== -->
+  <section class="section numbers" id="numbers">
+    <div class="section-top">
+      <span class="eyebrow">02 — By the numbers</span>
+      <span class="section-top-right mono-tag" id="numbersSnapshot">Live snapshot</span>
+    </div>
+ 
+    <h2 class="section-headline">What we're<br>building.</h2>
+ 
+    <div class="stat-grid">
+      <div class="stat">
+        <div class="stat-value" id="statProfiles">N/A</div>
+        <div class="stat-label">Profiles created</div>
+        <div class="stat-caption">free forever, for freshers</div>
+        <div class="stat-divider"></div>
+        <div class="stat-sub">PROFILES</div>
+        <p>Free forever for freshers and graduates. Showcase real projects, not a static résumé. Live the moment you sign up.</p>
+      </div>
+      <div class="stat">
+        <div class="stat-value">$5</div>
+        <div class="stat-label">Company registration</div>
+        <div class="stat-caption">flat fee, per year</div>
+        <div class="stat-divider"></div>
+        <div class="stat-sub">COMPANIES</div>
+        <p>One flat fee, never a commission. Post roles and message talent directly. Built for teams hiring fast.</p>
+      </div>
+      <div class="stat">
+        <div class="stat-value">7</div>
+        <div class="stat-label">Days to first profile view</div>
+        <div class="stat-caption">median, first week</div>
+        <div class="stat-divider"></div>
+        <div class="stat-sub">DISCOVERY</div>
+        <p>New profiles are searchable instantly. Recruiters filter by skill, not degree. Direct messages, no middleman.</p>
+      </div>
+      <div class="stat">
+        <div class="stat-value">$3</div>
+        <div class="stat-label">Homepage spotlight</div>
+        <div class="stat-caption">per month, optional</div>
+        <div class="stat-divider"></div>
+        <div class="stat-sub">SPOTLIGHT</div>
+        <p>Feature your work on the homepage for 30 days. Cancel anytime — no subscription trap.</p>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ===== PROCESS ===== -->
+  <section class="section process" id="process">
+    <div class="section-top">
+      <span class="eyebrow">03 — Process</span>
+      <span class="section-top-right mono-tag">Cycle: 0 → 1 in 7 days</span>
+    </div>
+ 
+    <div class="process-grid">
+      <h2 class="section-headline">How<br>ProJ.X<br>works.</h2>
+ 
+      <div class="process-list">
+        <div class="process-row">
+          <span class="process-num">01</span>
+          <span class="process-name">Sign up</span>
+          <span class="process-desc">Pick individual or company. Freshers register free in under two minutes.</span>
+          <span class="process-arrow">↗</span>
+        </div>
+        <div class="process-row">
+          <span class="process-num">02</span>
+          <span class="process-name">Build</span>
+          <span class="process-desc">Add projects, skills, and links. Your portfolio replaces your résumé.</span>
+          <span class="process-arrow">↗</span>
+        </div>
+        <div class="process-row">
+          <span class="process-num">03</span>
+          <span class="process-name">Get seen</span>
+          <span class="process-desc">Companies browse and message you directly. Boost it for $3 to hit the homepage.</span>
+          <span class="process-arrow">↗</span>
+        </div>
+        <div class="process-row">
+          <span class="process-num">04</span>
+          <span class="process-name">Get hired</span>
+          <span class="process-desc">Land freelance gigs or your first full-time offer. No recruiter, no commission.</span>
+          <span class="process-arrow">↗</span>
+        </div>
+ 
+        <div class="process-callout">
+          <div class="callout-main">0 → 1 <span class="callout-unit">7 days</span></div>
+          <div class="callout-steps">
+            <span><b>01</b> Sign up</span>
+            <span><b>02</b> Showcase</span>
+            <span><b>03</b> Get hired</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ===== PORTFOLIO / SPOTLIGHT ===== -->
+  <section class="section portfolio" id="portfolio">
+    <div class="section-top">
+      <span class="eyebrow">04 — Spotlight</span>
+      <a href="#browseTalent" class="section-top-right link">View all talent <span class="arrow">→</span></a>
+    </div>
+ 
+    <h2 class="section-headline">Featured<br>this month.</h2>
+ 
+    <div class="spotlight-grid" id="spotlightGrid"></div>
+    <div class="spotlight-bios" id="spotlightBios"></div>
+ 
+    <div class="browse-talent" id="browseTalent">
+      <div class="browse-head">
+        <h3>Browse talent</h3>
+        <input type="text" id="talentSearch" placeholder="Search by name or skill…">
+      </div>
+      <div class="talent-list" id="talentList">
+        <p class="talent-empty">No one has registered yet — be the first.</p>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ===== APPLY ===== -->
+  <section class="section apply" id="apply">
+    <div class="section-top">
+      <span class="eyebrow">05 — Join</span>
+      <span class="badge-pill"><span class="dot"></span> Open for new profiles — 2026</span>
+    </div>
+ 
+    <h2 class="apply-headline">Ready to<br>join ProJ.X?</h2>
+    <div class="apply-watermark" aria-hidden="true">projx</div>
+ 
+    <p class="apply-sub">Whether you're hunting for your first job, or hiring your first hire — we've got you covered.</p>
+ 
+    <div class="apply-ctas">
+      <button class="cta-pill" data-open="individual">Create free profile <span class="arrow">→</span></button>
+      <button class="cta-pill ghost" data-open="company">Register your company <span class="arrow">→</span></button>
+    </div>
+ 
+    <div class="apply-contact">
+      <span>✉ hello@projx.studio</span>
+      <span>◷ Support hours — Mon–Fri</span>
+      <span>↗ Help center</span>
+    </div>
+ 
+    <div class="apply-columns">
+      <div class="apply-col">
+        <h4>FOR INDIVIDUALS</h4>
+        <ul>
+          <li>Free forever, no credit card ever.</li>
+          <li>Showcase unlimited projects.</li>
+          <li>Boost to homepage for $3/month.</li>
+        </ul>
+      </div>
+      <div class="apply-col">
+        <h4>FOR COMPANIES</h4>
+        <ul>
+          <li>$5 flat fee, billed yearly.</li>
+          <li>Unlimited job posts &amp; messages.</li>
+          <li>Browse verified fresh talent.</li>
+        </ul>
+      </div>
+      <div class="apply-col">
+        <h4>HOW PAYMENTS WORK</h4>
+        <ul>
+          <li>Company fee renews once a year.</li>
+          <li>Boost is monthly, cancel anytime.</li>
+          <li>This is a demo — no real charges occur.</li>
+        </ul>
+      </div>
+      <div class="apply-col">
+        <h4>AFTER YOU JOIN</h4>
+        <ul>
+          <li>Individuals appear in Browse Talent instantly.</li>
+          <li>Companies can message any profile right away.</li>
+          <li>Boosted profiles show on the homepage for 30 days.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-left">
+      <div class="footer-logo">ProJ<span class="logo-dot">.</span>X<span class="reg">®</span></div>
+      <div class="footer-meta">Est. 2026 &nbsp;·&nbsp; Career Platform &amp; Hiring Network</div>
+    </div>
+    <nav class="footer-nav">
+      <a href="#hero">Mission</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#process">Process</a>
+      <a href="#apply">Apply</a>
+      <a href="#" class="footer-social">Twitter</a>
+      <a href="#" class="footer-social">LinkedIn</a>
+    </nav>
+    <div class="footer-right">
+      <div>Remote-first · Worldwide</div>
+      <div class="footer-copy">© 2026 ProJ.X. All rights reserved. Demo project — no real payments processed.</div>
+    </div>
+  </footer>
+ 
+<!-- ===== TOAST ===== -->
+<div class="toast" id="toast"></div>
+ 
+<!-- ===== MODAL: INDIVIDUAL ===== -->
+<div class="modal-overlay" id="modalIndividual">
+  <div class="modal">
+    <button class="modal-close" data-close>×</button>
+    <div class="modal-view" data-view="form">
+      <span class="modal-eyebrow">Free profile</span>
+      <h3>Create your profile</h3>
+      <p class="modal-sub">Freshers and recent graduates always register for free.</p>
+      <form id="formIndividual">
+        <label>Full name<input type="text" name="name" required placeholder="Aisha Khan"></label>
+        <label>Email<input type="email" name="email" required placeholder="you@email.com"></label>
+        <label>Role / skill<input type="text" name="role" required placeholder="UI/UX Design, Full-Stack Dev…"></label>
+        <label>Short bio<textarea name="bio" rows="3" required placeholder="A line or two about what you build."></textarea></label>
+        <label>Portfolio / project link <span class="optional">(optional)</span><input type="url" name="link" placeholder="https://"></label>
+        <button type="submit" class="modal-submit">Create free profile</button>
+      </form>
+    </div>
+    <div class="modal-view" data-view="boostOffer" hidden>
+      <span class="modal-eyebrow">You're live 🎉</span>
+      <h3>Want more eyes on it?</h3>
+      <p class="modal-sub">Feature <b id="boostOfferName">your profile</b> on the ProJ.X homepage for 30 days.</p>
+      <div class="boost-price">$3 <span>/ 30 days</span></div>
+      <button class="modal-submit" id="confirmBoostFromOffer">Boost my profile — $3</button>
+      <button class="modal-secondary" data-close>Maybe later</button>
+    </div>
+    <div class="modal-view" data-view="done" hidden>
+      <span class="modal-eyebrow">All set</span>
+      <h3 id="doneTitle">You're in.</h3>
+      <p class="modal-sub" id="doneSub">Your profile is live and visible in Browse Talent.</p>
+      <button class="modal-submit" data-close>Close</button>
+    </div>
+  </div>
+</div>
+ 
+<!-- ===== MODAL: COMPANY ===== -->
+<div class="modal-overlay" id="modalCompany">
+  <div class="modal">
+    <button class="modal-close" data-close>×</button>
+    <div class="modal-view" data-view="form">
+      <span class="modal-eyebrow">$5 / year</span>
+      <h3>Register your company</h3>
+      <p class="modal-sub">One flat fee. Browse and message fresh talent for a full year.</p>
+      <form id="formCompany">
+        <label>Company name<input type="text" name="company" required placeholder="Northwind Labs"></label>
+        <label>Contact email<input type="email" name="email" required placeholder="hiring@company.com"></label>
+        <label>Industry
+          <select name="industry" required>
+            <option value="">Select one…</option>
+            <option>Technology / SaaS</option>
+            <option>Design / Creative</option>
+            <option>Marketing / Media</option>
+            <option>Finance</option>
+            <option>Other</option>
+          </select>
+        </label>
+        <button type="submit" class="modal-submit">Continue to payment</button>
+      </form>
+    </div>
+    <div class="modal-view" data-view="pay" hidden>
+      <span class="modal-eyebrow">Step 2 of 2</span>
+      <h3>Confirm &amp; pay</h3>
+      <p class="modal-sub">Registering <b id="payCompanyName">your company</b> for one year.</p>
+      <div class="boost-price">$5 <span>/ year</span></div>
+      <p class="demo-note">This is a demo checkout — no card details are collected and nothing is actually charged.</p>
+      <button class="modal-submit" id="confirmCompanyPay">Pay $5 &amp; register (demo)</button>
+      <button class="modal-secondary" id="backToCompanyForm">← Back</button>
+    </div>
+    <div class="modal-view" data-view="done" hidden>
+      <span class="modal-eyebrow">Welcome aboard</span>
+      <h3>You're registered.</h3>
+      <p class="modal-sub">Your company can now browse and message talent for the next 12 months.</p>
+      <button class="modal-submit" data-close>Close</button>
+    </div>
+  </div>
+</div>
+ 
+<!-- ===== MODAL: BOOST ===== -->
+<div class="modal-overlay" id="modalBoost">
+  <div class="modal">
+    <button class="modal-close" data-close>×</button>
+    <div class="modal-view" data-view="form">
+      <span class="modal-eyebrow">Homepage spotlight</span>
+      <h3>Boost <span id="boostName">this profile</span></h3>
+      <p class="modal-sub">Feature this profile on the ProJ.X homepage for 30 days.</p>
+      <div class="boost-price">$3 <span>/ 30 days</span></div>
+      <p class="demo-note">Demo checkout — no real payment is processed.</p>
+      <button class="modal-submit" id="confirmStandaloneBoost">Boost — $3 (demo)</button>
+      <button class="modal-secondary" data-close>Cancel</button>
+    </div>
+    <div class="modal-view" data-view="done" hidden>
+      <span class="modal-eyebrow">Boosted</span>
+      <h3>Live on the homepage.</h3>
+      <p class="modal-sub">This profile will appear in Spotlight for the next 30 days.</p>
+      <button class="modal-submit" data-close>Close</button>
+    </div>
+  </div>
+</div>
+ 
+<script src="pj.js"></script>
+</body>
+</html>
+ 
+
+
+
